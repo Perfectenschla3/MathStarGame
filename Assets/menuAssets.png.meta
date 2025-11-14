@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 6e6fabeb448c2d642a9f7fa3e95c2e3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5896659278644323213
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_0
+  - first:
+      213: 1357570072493916374
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_1
+  - first:
+      213: 7055105759012460512
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_2
+  - first:
+      213: 1432413544916094082
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_3
+  - first:
+      213: 6524896240354343296
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_4
+  - first:
+      213: -1842858426813138359
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_5
+  - first:
+      213: 5248052823165511700
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_6
+  - first:
+      213: -1735089456030465443
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_7
+  - first:
+      213: 2455846209473349840
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_8
+  - first:
+      213: 3815462024967366955
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_9
+  - first:
+      213: 5758951269533875588
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_10
+  - first:
+      213: 7758082673948386407
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_11
+  - first:
+      213: -9038866597131783198
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_12
+  - first:
+      213: -6036405386248037069
+    second: ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Star_Logo
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 787
+        width: 238
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 1, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d832b114f5425d150800000000000000
+      internalID: 5896659278644323213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_text
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 697
+        width: 470
+        height: 68
+      alignment: 9
+      pivot: {x: 0.50191474, y: 0.48752847}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d806aaad1be41220800000000000000
+      internalID: 2455846209473349840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play_Button
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 476
+        width: 358
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b292c2c1f7e33f430800000000000000
+      internalID: 3815462024967366955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Button
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 368
+        width: 358
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48df95bdaa7ebef40800000000000000
+      internalID: 5758951269533875588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hwtp_button
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 261
+        width: 358
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7646ece761f3aab60800000000000000
+      internalID: 7758082673948386407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High_Scores_button
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 156
+        width: 358
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3f0d948be7f8280800000000000000
+      internalID: -9038866597131783198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_Button
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 55
+        width: 358
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d5e6098416a3ca0800000000000000
+      internalID: -6036405386248037069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aa18cf176c1e24442b16a094263494bd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_1: 1357570072493916374
+      ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_2: 7055105759012460512
+      ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_3: 1432413544916094082
+      ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_4: 6524896240354343296
+      ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_5: -1842858426813138359
+      ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_6: 5248052823165511700
+      ChatGPT Image Oct 31, 2025, 12_42_48 PM (1)_7: -1735089456030465443
+      High_Scores_button: -9038866597131783198
+      Play_Button: 3815462024967366955
+      Quit_Button: -6036405386248037069
+      Settings_Button: 5758951269533875588
+      Star_Logo: 5896659278644323213
+      hwtp_button: 7758082673948386407
+      logo_text: 2455846209473349840
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
